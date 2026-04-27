@@ -1,0 +1,163 @@
+/* ═══════════════════════════════════════════════════════════════════
+   TTF Technologies — Comprehensive Light Theme CSS Overrides
+   Activated by:  html.light-theme  (toggled via ThemeContext)
+   Covers every colour token used across all 6 pages + shared
+   components (navbar, footer, modals, cards, forms, map overlay).
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* ─── 1. Body & page background ──────────────────────────────────── */
+html.light-theme body                     { background-color: #f4f7ff; color: #060c2a; }
+html.light-theme ::-webkit-scrollbar-track{ background: #f4f7ff; }
+
+/* ─── 2. text-white / text-white/<opacity> ──────────────────────── */
+/* Base (full opacity) — pitch-dark navy, very readable               */
+html.light-theme .text-white              { color: #060c2a !important; }
+
+/* Stepped opacities — each step is meaningfully darker than before   */
+html.light-theme .text-white\/5           { color: rgba(6,12,42,.11)  !important; }
+html.light-theme .text-white\/10          { color: rgba(6,12,42,.20)  !important; }
+html.light-theme .text-white\/20          { color: rgba(6,12,42,.32)  !important; }
+html.light-theme .text-white\/25          { color: rgba(6,12,42,.38)  !important; }
+html.light-theme .text-white\/30          { color: rgba(6,12,42,.46)  !important; }
+html.light-theme .text-white\/35          { color: rgba(6,12,42,.52)  !important; }
+html.light-theme .text-white\/40          { color: rgba(6,12,42,.58)  !important; }
+html.light-theme .text-white\/45          { color: rgba(6,12,42,.63)  !important; }
+html.light-theme .text-white\/50          { color: rgba(6,12,42,.68)  !important; }
+html.light-theme .text-white\/55          { color: rgba(6,12,42,.73)  !important; }
+html.light-theme .text-white\/60          { color: rgba(6,12,42,.77)  !important; }
+html.light-theme .text-white\/65          { color: rgba(6,12,42,.81)  !important; }
+html.light-theme .text-white\/70          { color: rgba(6,12,42,.85)  !important; }
+html.light-theme .text-white\/75          { color: rgba(6,12,42,.88)  !important; }
+html.light-theme .text-white\/80          { color: rgba(6,12,42,.91)  !important; }
+html.light-theme .text-white\/85          { color: rgba(6,12,42,.94)  !important; }
+html.light-theme .text-white\/90          { color: rgba(6,12,42,.96)  !important; }
+
+/* Keep white text INSIDE gradient-coloured buttons / icon containers */
+html.light-theme [class*="bg-gradient-to"] .text-white,
+html.light-theme [class*="bg-gradient-to"] svg                          { color: #ffffff !important; }
+html.light-theme .from-\[\#e91e8c\]                                     .text-white,
+html.light-theme .from-\[\#7c3aed\]                                     .text-white,
+html.light-theme .from-\[\#0ea5e9\]                                     .text-white,
+html.light-theme .from-\[\#10b981\]                                     .text-white,
+html.light-theme .from-\[\#f59e0b\]                                     .text-white,
+html.light-theme .from-\[\#ef4444\]                                     .text-white,
+html.light-theme .from-\[\#E31E24\]                                     .text-white,
+html.light-theme .from-\[\#c2185b\]                                     .text-white,
+html.light-theme .from-\[\#5b21b6\]                                     .text-white { color: #ffffff !important; }
+
+/* ─── 3. Solid dark section backgrounds ─────────────────────────── */
+html.light-theme .bg-\[\#050b1f\]         { background-color: #f4f7ff !important; }
+html.light-theme .bg-\[\#030812\]         { background-color: #e8eeff !important; }
+html.light-theme .bg-\[\#0d1033\]         { background-color: #eaedff !important; }
+html.light-theme .bg-\[\#0a1040\]         { background-color: #e6ecff !important; }
+html.light-theme .bg-\[\#0a0f2e\]         { background-color: #e4eaff !important; }
+html.light-theme .bg-\[\#0b1230\]         { background-color: #f4f7ff !important; }
+
+/* Opacity-modified dark backgrounds (navscrolled, overlays, modals) */
+html.light-theme .bg-\[\#050b1f\]\/5      { background-color: rgba(244,247,255,.05)  !important; }
+html.light-theme .bg-\[\#050b1f\]\/10     { background-color: rgba(244,247,255,.10)  !important; }
+html.light-theme .bg-\[\#050b1f\]\/30     { background-color: rgba(244,247,255,.30)  !important; }
+html.light-theme .bg-\[\#050b1f\]\/60     { background-color: rgba(244,247,255,.65)  !important; }
+html.light-theme .bg-\[\#050b1f\]\/70     { background-color: rgba(244,247,255,.75)  !important; }
+html.light-theme .bg-\[\#050b1f\]\/80     { background-color: rgba(244,247,255,.83)  !important; }
+html.light-theme .bg-\[\#050b1f\]\/90     { background-color: rgba(244,247,255,.94)  !important; }
+html.light-theme .bg-\[\#050b1f\]\/95     { background-color: rgba(244,247,255,.97)  !important; }
+html.light-theme .bg-\[\#0b1230\]\/90     { background-color: rgba(244,247,255,.96)  !important; }
+
+/* Glass / frosted-card backgrounds */
+html.light-theme .bg-white\/5             { background-color: rgba(6,12,42,.05)      !important; }
+html.light-theme .bg-white\/8             { background-color: rgba(6,12,42,.07)      !important; }
+html.light-theme .bg-white\/10            { background-color: rgba(6,12,42,.08)      !important; }
+html.light-theme .bg-white\/15            { background-color: rgba(6,12,42,.11)      !important; }
+html.light-theme .bg-white\/20            { background-color: rgba(6,12,42,.14)      !important; }
+html.light-theme .bg-white\/\[0\.03\]     { background-color: rgba(6,12,42,.035)     !important; }
+html.light-theme .bg-white\/\[0\.06\]     { background-color: rgba(6,12,42,.06)      !important; }
+html.light-theme .bg-white\/\[0\.07\]     { background-color: rgba(6,12,42,.07)      !important; }
+html.light-theme .bg-white\/\[0\.08\]     { background-color: rgba(6,12,42,.08)      !important; }
+
+/* Hover bg variants */
+html.light-theme .hover\:bg-white\/5:hover  { background-color: rgba(6,12,42,.05)    !important; }
+html.light-theme .hover\:bg-white\/8:hover  { background-color: rgba(6,12,42,.07)    !important; }
+html.light-theme .hover\:bg-white\/10:hover { background-color: rgba(6,12,42,.08)    !important; }
+html.light-theme .hover\:bg-white\/20:hover { background-color: rgba(6,12,42,.14)    !important; }
+
+/* ─── 4. Borders — noticeably stronger outlines ──────────────────── */
+html.light-theme .border-white\/5         { border-color: rgba(6,12,42,.14)          !important; }
+html.light-theme .border-white\/10        { border-color: rgba(6,12,42,.22)          !important; }
+html.light-theme .border-white\/15        { border-color: rgba(6,12,42,.28)          !important; }
+html.light-theme .border-white\/20        { border-color: rgba(6,12,42,.32)          !important; }
+html.light-theme .border-white\/25        { border-color: rgba(6,12,42,.38)          !important; }
+html.light-theme .border-white\/30        { border-color: rgba(6,12,42,.44)          !important; }
+
+html.light-theme .hover\:border-white\/20:hover { border-color: rgba(6,12,42,.36)    !important; }
+html.light-theme .hover\:border-white\/30:hover { border-color: rgba(6,12,42,.44)    !important; }
+html.light-theme .hover\:border-white\/40:hover { border-color: rgba(6,12,42,.52)    !important; }
+
+/* ─── 5. Gradient backgrounds (section banners + overlays) ──────── */
+/* ── from-* ── */
+html.light-theme .from-\[\#050b1f\]       { --tw-gradient-from: #eef1ff !important; }
+html.light-theme .from-\[\#0d1033\]       { --tw-gradient-from: #eaedff !important; }
+html.light-theme .from-\[\#0a1040\]       { --tw-gradient-from: #e6ecff !important; }
+html.light-theme .from-\[\#0a0f2e\]       { --tw-gradient-from: #e4eaff !important; }
+
+/* from-* with opacity (image overlay gradients) */
+html.light-theme .from-\[\#050b1f\]\/60   { --tw-gradient-from: rgba(244,247,255,.38) !important; }
+html.light-theme .from-\[\#050b1f\]\/70   { --tw-gradient-from: rgba(244,247,255,.45) !important; }
+html.light-theme .from-\[\#050b1f\]\/80   { --tw-gradient-from: rgba(244,247,255,.52) !important; }
+
+/* ── via-* ── */
+html.light-theme .via-\[\#0d1033\]        { --tw-gradient-via: #e6ecff !important; }
+html.light-theme .via-\[\#0a0f2e\]        { --tw-gradient-via: #e2e9ff !important; }
+html.light-theme .via-\[\#0a1040\]        { --tw-gradient-via: #e4eaff !important; }
+html.light-theme .via-\[\#050b1f\]        { --tw-gradient-via: #eef1ff !important; }
+
+/* via-* with opacity */
+html.light-theme .via-\[\#050b1f\]\/40    { --tw-gradient-via: rgba(244,247,255,.30) !important; }
+html.light-theme .via-\[\#050b1f\]\/80    { --tw-gradient-via: rgba(244,247,255,.60) !important; }
+html.light-theme .via-\[\#0a0f2e\]\/50    { --tw-gradient-via: rgba(228,234,255,.22) !important; }
+
+/* ── to-* ── */
+html.light-theme .to-\[\#050b1f\]         { --tw-gradient-to: #f4f7ff               !important; }
+html.light-theme .to-\[\#0d1033\]         { --tw-gradient-to: #eaedff               !important; }
+html.light-theme .to-\[\#1a0533\]         { --tw-gradient-to: #ebe5ff               !important; }
+html.light-theme .to-\[\#150528\]         { --tw-gradient-to: #ede8ff               !important; }
+html.light-theme .to-\[\#5b21b6\]\/0      { --tw-gradient-to: transparent           !important; }
+
+/* ─── 6. Divider / hr ────────────────────────────────────────────── */
+html.light-theme .divide-white\/10 > * + * { border-color: rgba(6,12,42,.20)         !important; }
+html.light-theme hr                        { border-color: rgba(6,12,42,.20)         !important; }
+
+/* ─── 7. Form inputs ─────────────────────────────────────────────── */
+html.light-theme input,
+html.light-theme textarea,
+html.light-theme select {
+  color:            #060c2a             !important;
+  background-color: rgba(6,12,42,.05)   !important;
+  border-color:     rgba(6,12,42,.24)   !important;
+}
+html.light-theme input::placeholder,
+html.light-theme textarea::placeholder  { color: rgba(6,12,42,.46)                  !important; }
+html.light-theme .placeholder-white\/30::placeholder { color: rgba(6,12,42,.46)     !important; }
+html.light-theme .placeholder-white\/40::placeholder { color: rgba(6,12,42,.54)     !important; }
+
+/* ─── 8. Timeline ring dots  ring-[#050b1f] ─────────────────────── */
+html.light-theme .ring-\[\#050b1f\]       { --tw-ring-color: #f4f7ff               !important; }
+
+/* ─── 9. Shadows ──────────────────────────────────────────────────── */
+html.light-theme .shadow-black\/40        { box-shadow: 0 8px 32px rgba(6,12,42,.15) !important; }
+html.light-theme .shadow-black\/60        { box-shadow: 0 8px 48px rgba(6,12,42,.20) !important; }
+html.light-theme .shadow-2xl              { box-shadow: 0 8px 32px rgba(6,12,42,.15) !important; }
+
+/* ─── 10. Green status dot ───────────────────────────────────────── */
+html.light-theme .bg-green-400            { background-color: #22c55e !important; }
+
+/* ─── 11. Glow orbs — hidden in light theme (clean, no colour bleed) */
+html.light-theme .glow-orb                { display: none !important; }
+
+/* ─── 12. Smooth theme transition on all colour props ────────────── */
+html.light-theme *,
+html.dark-theme  * {
+  transition-property: background-color, border-color, color, box-shadow;
+  transition-duration: 0.28s;
+  transition-timing-function: ease;
+}
